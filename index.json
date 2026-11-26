@@ -1,5 +1,13 @@
 {
   "schema": 1,
+  "features": {
+    "cfu": {
+      "latestRelease": {
+        "repo": "MasterRDF/Carry-Forward-Unleashed",
+        "asset": "Carry-Forward-Unleashed-main.zip"
+      }
+    }
+  },
   "items": [
     {
       "id": "mock_mp_matchmaking",

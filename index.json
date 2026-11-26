@@ -1,0 +1,31 @@
+{
+    "schema": 1,
+    "items": [
+        {
+            "id": "mock_mp_matchmaking",
+            "type": "ui",
+            "name": "Mock Multiplayer Matchmaking",
+            "author": "Maverick",
+            "version": "1.2-beta",
+            "description": "Find a Match and Quick Play start offline matches against bots, with a map vote between matches. Matches keep rolling until you leave the lobby, and friends can join from the Kronos friends list to play co-op.",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 423,
+                    "hash": "3cdcf0ae794f70c31e66fe38b5bb91975078ad1b9c92f53a3a60c8026e2813ae",
+                    "urls": [
+                        "https://github.com/77Maverick88/mock-multiplayer-matchmaking/releases/download/1.2/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/mp_matchmaking_post.lua",
+                    "size": 148061,
+                    "hash": "594a6ee04ec13aa6bc9b816b652e4834fb2da442f98ea3dc9bba5baff5405770",
+                    "urls": [
+                        "https://github.com/77Maverick88/mock-multiplayer-matchmaking/releases/download/1.2/mp_matchmaking_post.lua"
+                    ]
+                }
+            ]
+        }
+    ]
+}
